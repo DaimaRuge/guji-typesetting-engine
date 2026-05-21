@@ -1,0 +1,62 @@
+id: song-jingzhushu
+name: 宋本经注疏（八行十六字）
+description: 宋元刻本经注疏典型版式：竖排、半叶八行、每行十六字、双行小注、四周双边、单鱼尾书口。
+direction: vertical
+page:
+  size: ["180mm", "260mm"]
+  margin: { top: 80, bottom: 80, inner: 60, outer: 60 }
+  border:
+    style: frame+rules
+    color: "#1a1a1a"
+    strokeWidth: 0.8
+  banner:
+    kind: yuwei
+    text: "{{book}}"
+    showPageNo: true
+  centerFold:
+    width: 14
+    mouthStyle: white
+    fishtail:
+      count: 1
+      positionRatio: 0.25
+    imprint:
+      showTitle: true
+      showVolume: true
+      showLeaf: true
+      showCutter: false
+layout:
+  columnsPerHalfLeaf: 8
+  charsPerColumn: 16
+  columnRules: true
+  noteStyle: double-line-small
+  notePuncStyle: none
+fonts:
+  main: { family: "STSong, 宋体, serif", size: 16, color: "#000" }
+  note: { family: "STSong, 宋体, serif", size: 9, color: "#000" }
+  title: { family: "STSong, 宋体, serif", size: 22, color: "#000", bold: true }
+  special: { family: "STKaiti, 楷体, serif", size: 16, color: "#000" }
+punctuation:
+  enable: false
+  style: none
+missingGlyphs:
+  strategy: placeholder
+
+edition:
+  enabled: true
+  binding: xianzhuang
+  cover:
+    color: "#d4c4a8"
+    title: "{{book}}"
+    titleSlip:
+      show: true
+      position: upper-left
+      text: "{{book}}"
+  titleLeaf:
+    layout: centered-vertical
+    title: "{{book}}"
+    subtitle: "{{volume}}"
+    protectiveLeaf: true
+  spine:
+    titleOnFoot: "{{book}}"
+    volumeOnRoot: "{{volume}}"
+    showSewingHoles: true

@@ -1,0 +1,29 @@
+id: dazhengzang
+name: 大正新脩大藏经
+description: 大正藏典型版式：横排、双栏、每栏约 29 字、校勘记列于栏外，附带行号。
+direction: horizontal
+page:
+  size: ["210mm", "297mm"]
+  margin: { top: 70, bottom: 70, inner: 55, outer: 55 }
+  border:
+    style: frame
+    color: "#000"
+    strokeWidth: 0.6
+  banner:
+    kind: modern-running-head
+    text: "{{book}}"
+    showPageNo: true
+layout:
+  columnsPerHalfLeaf: 1
+  charsPerColumn: 29
+  noteStyle: modern-footnote
+  notePuncStyle: none
+fonts:
+  main: { family: "STSong, 宋体, serif", size: 11, color: "#000", lineHeight: 1.7 }
+  note: { family: "STSong, 宋体, serif", size: 8, color: "#000", lineHeight: 1.4 }
+  title: { family: "STSong, 宋体, serif", size: 14, color: "#000", bold: true }
+punctuation:
+  enable: true
+  style: judou
+missingGlyphs:
+  strategy: placeholder

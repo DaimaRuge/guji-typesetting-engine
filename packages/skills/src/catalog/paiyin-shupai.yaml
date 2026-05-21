@@ -1,0 +1,60 @@
+id: paiyin-shupai
+name: 现代排印竖排（兼容 EasyPage SP）
+description: 中华书局点校本风格：竖排、半叶十二行、每行二十一字、双行夹注、新式标点。
+direction: vertical
+page:
+  size: ["165mm", "240mm"]
+  margin: { top: 60, bottom: 60, inner: 50, outer: 50 }
+  border:
+    style: none
+  banner:
+    kind: modern-running-head
+    text: "{{book}}"
+    showPageNo: true
+
+  centerFold:
+    width: 14
+    mouthStyle: white
+    fishtail:
+      count: 1
+      positionRatio: 0.25
+    imprint:
+      showTitle: true
+      showVolume: true
+      showLeaf: true
+      showCutter: false
+layout:
+  columnsPerHalfLeaf: 12
+  charsPerColumn: 21
+  columnRules: false
+  noteStyle: double-line-small
+  notePuncStyle: judou
+fonts:
+  main: { family: "STSong, 宋体, serif", size: 12, color: "#111" }
+  note: { family: "STSong, 宋体, serif", size: 8, color: "#222" }
+  title: { family: "STKaiti, 楷体, serif", size: 18, color: "#111", bold: true }
+punctuation:
+  enable: true
+  style: modern
+missingGlyphs:
+  strategy: placeholder
+
+edition:
+  enabled: true
+  binding: xianzhuang
+  cover:
+    color: "#d4c4a8"
+    title: "{{book}}"
+    titleSlip:
+      show: true
+      position: upper-left
+      text: "{{book}}"
+  titleLeaf:
+    layout: centered-vertical
+    title: "{{book}}"
+    subtitle: "{{volume}}"
+    protectiveLeaf: true
+  spine:
+    titleOnFoot: "{{book}}"
+    volumeOnRoot: "{{volume}}"
+    showSewingHoles: true

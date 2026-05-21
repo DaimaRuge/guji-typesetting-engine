@@ -1,0 +1,24 @@
+{
+  "name": "@guji/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": { "guji": "./src/cli.ts" },
+  "scripts": {
+    "start": "tsx src/cli.ts",
+    "build": "tsc -p tsconfig.json",
+    "test": "tsx src/test-m8.ts"
+  },
+  "dependencies": {
+    "@guji/core": "workspace:*",
+    "@guji/skills": "workspace:*",
+    "@guji/agents": "workspace:*",
+    "@guji/providers": "workspace:*",
+    "@guji/render-html": "workspace:*",
+    "@guji/render-pdf": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.16.5",
+    "typescript": "^5.5.4",
+    "@types/node": "^22.5.0"
+  }
+}

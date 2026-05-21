@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Guji",
+  "version": "0.1.0",
+  "identifier": "art.guji.desktop",
+  "build": {
+    "frontendDist": "../web/.next",
+    "devUrl": "http://localhost:3000",
+    "beforeDevCommand": "pnpm --filter @guji/web dev",
+    "beforeBuildCommand": "pnpm --filter @guji/web build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "古籍排版引擎 · Guji",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 960,
+        "minHeight": 640
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/icon.png"
+    ]
+  }
+}

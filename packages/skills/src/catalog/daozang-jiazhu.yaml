@@ -1,0 +1,63 @@
+id: daozang-jiazhu
+name: 道藏夹注
+description: 道藏经注本：竖排、半叶六行、每行十五字、双行小注、单边框。
+direction: vertical
+extends: daozang-baiwen
+page:
+  size: ["210mm", "300mm"]
+  margin: { top: 70, bottom: 70, inner: 55, outer: 55 }
+  border:
+    style: frame+rules
+    color: "#222"
+    strokeWidth: 0.6
+  banner:
+    kind: yuwei
+    text: "{{book}}"
+    showPageNo: true
+
+  centerFold:
+    width: 14
+    mouthStyle: white
+    fishtail:
+      count: 1
+      positionRatio: 0.25
+    imprint:
+      showTitle: true
+      showVolume: true
+      showLeaf: true
+      showCutter: false
+layout:
+  columnsPerHalfLeaf: 6
+  charsPerColumn: 15
+  columnRules: true
+  noteStyle: double-line-small
+  notePuncStyle: none
+fonts:
+  main: { family: "STSong, 宋体, serif", size: 20, color: "#000" }
+  note: { family: "STSong, 宋体, serif", size: 11, color: "#000" }
+  title: { family: "STSong, 宋体, serif", size: 26, color: "#000", bold: true }
+punctuation:
+  enable: false
+  style: none
+missingGlyphs:
+  strategy: placeholder
+
+edition:
+  enabled: true
+  binding: xianzhuang
+  cover:
+    color: "#d4c4a8"
+    title: "{{book}}"
+    titleSlip:
+      show: true
+      position: upper-left
+      text: "{{book}}"
+  titleLeaf:
+    layout: centered-vertical
+    title: "{{book}}"
+    subtitle: "{{volume}}"
+    protectiveLeaf: true
+  spine:
+    titleOnFoot: "{{book}}"
+    volumeOnRoot: "{{volume}}"
+    showSewingHoles: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "古籍版式与装订"
+  short_description: "识别、解释和描述古籍书页版式与装订结构"
+  default_prompt: "Use $guji-page-binding-layout to identify traditional Chinese book page-layout and binding-layout terms."

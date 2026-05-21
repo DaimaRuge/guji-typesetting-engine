@@ -1,0 +1,21 @@
+# dependencies & build artifacts
+**/node_modules/
+**/dist/
+**/out/
+**/.next/
+**/.turbo/
+*.log
+
+# env & secrets
+.env
+.env.*
+!.env.example
+
+# M8: local user settings
+.guji/
+**/settings.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp

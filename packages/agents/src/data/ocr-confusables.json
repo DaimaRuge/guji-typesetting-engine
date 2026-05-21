@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "name": "guji-ocr-confusables",
+    "version": "0.1.0",
+    "notes": "Common OCR confusion pairs in CJK woodblock prints. Each entry lists the wrongly-recognized form (key) and the most likely true forms (values), in priority order. The TextCleaner LangGraph node consults this list before invoking the LLM."
+  },
+  "pairs": [
+    { "wrong": "丨", "candidates": ["一", "丿", "丨"] },
+    { "wrong": "口", "candidates": ["口", "曰", "日"] },
+    { "wrong": "曰", "candidates": ["曰", "日"] },
+    { "wrong": "日", "candidates": ["日", "曰"] },
+    { "wrong": "己", "candidates": ["己", "已", "巳"] },
+    { "wrong": "已", "candidates": ["已", "己", "巳"] },
+    { "wrong": "巳", "candidates": ["巳", "已", "己"] },
+    { "wrong": "戊", "candidates": ["戊", "戌", "戍"] },
+    { "wrong": "戌", "candidates": ["戌", "戊", "戍"] },
+    { "wrong": "土", "candidates": ["土", "士"] },
+    { "wrong": "士", "candidates": ["士", "土"] },
+    { "wrong": "未", "candidates": ["未", "末"] },
+    { "wrong": "末", "candidates": ["末", "未"] },
+    { "wrong": "天", "candidates": ["天", "夫"] },
+    { "wrong": "夫", "candidates": ["夫", "天"] },
+    { "wrong": "千", "candidates": ["千", "干"] },
+    { "wrong": "干", "candidates": ["干", "千"] },
+    { "wrong": "刀", "candidates": ["刀", "力"] },
+    { "wrong": "力", "candidates": ["力", "刀"] },
+    { "wrong": "于", "candidates": ["於", "于"] },
+    { "wrong": "于", "candidates": ["于", "干"] },
+    { "wrong": "余", "candidates": ["餘", "余"] },
+    { "wrong": "口", "candidates": ["口", "囗"] },
+    { "wrong": "囗", "candidates": ["囗", "口"] },
+    { "wrong": "弟", "candidates": ["弟", "第"] },
+    { "wrong": "第", "candidates": ["第", "弟"] },
+    { "wrong": "万", "candidates": ["萬", "万"] },
+    { "wrong": "卩", "candidates": ["卩", "卪"] }
+  ],
+  "noise": ["•", "·", "◦", "○", "□", "■", "▪", "‐", "—"]
+}

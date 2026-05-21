@@ -1,0 +1,27 @@
+id: paiyin-hengpai
+name: 现代排印横排（兼容 EasyPage HP）
+description: 横排现代排印本：横排单栏、双行夹注、新式标点。
+direction: horizontal
+page:
+  size: ["165mm", "240mm"]
+  margin: { top: 60, bottom: 60, inner: 50, outer: 50 }
+  border:
+    style: none
+  banner:
+    kind: modern-running-head
+    text: "{{book}}"
+    showPageNo: true
+layout:
+  columnsPerHalfLeaf: 1
+  charsPerColumn: 32
+  noteStyle: double-line-small
+  notePuncStyle: judou
+fonts:
+  main: { family: "STSong, 宋体, serif", size: 11, color: "#111", lineHeight: 1.8 }
+  note: { family: "STSong, 宋体, serif", size: 8, color: "#222", lineHeight: 1.5 }
+  title: { family: "STKaiti, 楷体, serif", size: 16, color: "#111", bold: true }
+punctuation:
+  enable: true
+  style: modern
+missingGlyphs:
+  strategy: placeholder

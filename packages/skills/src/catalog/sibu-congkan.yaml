@@ -1,0 +1,68 @@
+id: sibu-congkan
+name: 四部丛刊本（影印宋元旧本）
+description: 民国涵芬楼《四部丛刊》影印典型版式：半叶十行、每行二十字、左右双边、上下白口、单鱼尾。多保留原本字体与栏线，便于复制研习。
+direction: vertical
+page:
+  size: ["185mm", "270mm"]
+  margin: { top: 80, bottom: 80, inner: 60, outer: 60 }
+  border:
+    style: frame+rules
+    color: "#1a1a1a"
+    strokeWidth: 0.7
+  banner:
+    kind: yuwei
+    text: "{{book}}"
+    showPageNo: true
+
+  centerFold:
+    width: 14
+    mouthStyle: white
+    fishtail:
+      count: 1
+      positionRatio: 0.25
+    imprint:
+      showTitle: true
+      showVolume: true
+      showLeaf: true
+      showCutter: false
+layout:
+  columnsPerHalfLeaf: 10
+  charsPerColumn: 20
+  columnRules: true
+  noteStyle: double-line-small
+  notePuncStyle: none
+fonts:
+  main: { family: "STSong, 宋体, serif", size: 14, color: "#000" }
+  note: { family: "STSong, 宋体, serif", size: 8, color: "#000" }
+  title: { family: "STSong, 宋体, serif", size: 20, color: "#000", bold: true }
+  special: { family: "STKaiti, 楷体, serif", size: 14, color: "#000" }
+punctuation:
+  enable: false
+  style: none
+missingGlyphs:
+  strategy: placeholder
+toggles:
+  removePunctuation: false
+  hideNotes: false
+  enableCircling: true
+  showColumnRules: true
+
+edition:
+  enabled: true
+  binding: xianzhuang
+  cover:
+    color: "#d4c4a8"
+    title: "{{book}}"
+    titleSlip:
+      show: true
+      position: upper-left
+      text: "{{book}}"
+  titleLeaf:
+    layout: centered-vertical
+    title: "{{book}}"
+    subtitle: "{{volume}}"
+    protectiveLeaf: true
+  spine:
+    titleOnFoot: "{{book}}"
+    volumeOnRoot: "{{volume}}"
+    showSewingHoles: true

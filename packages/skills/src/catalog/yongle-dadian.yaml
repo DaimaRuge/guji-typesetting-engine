@@ -1,0 +1,74 @@
+id: yongle-dadian
+name: 永乐大典本（明内府大字本）
+description: 明永乐大典抄本风格：大字行宽、半叶八行、每行十四字、四周双边、朱丝栏。适合训读、誊本及学术注疏。
+direction: vertical
+page:
+  size: ["220mm", "320mm"]
+  margin: { top: 100, bottom: 100, inner: 80, outer: 80 }
+  border:
+    style: double
+    color: "#a01e1e"
+    strokeWidth: 1.0
+  banner:
+    kind: yuwei
+    text: "{{book}}"
+    showPageNo: true
+
+  centerFold:
+    width: 14
+    mouthStyle: white
+    fishtail:
+      count: 1
+      positionRatio: 0.25
+    imprint:
+      showTitle: true
+      showVolume: true
+      showLeaf: true
+      showCutter: false
+layout:
+  columnsPerHalfLeaf: 8
+  charsPerColumn: 14
+  columnRules: true
+  noteStyle: double-line-small
+  notePuncStyle: none
+fonts:
+  main: { family: "STKaiti, 楷体, serif", size: 18, color: "#000" }
+  note: { family: "STKaiti, 楷体, serif", size: 10, color: "#a01e1e" }
+  title: { family: "STKaiti, 楷体, serif", size: 26, color: "#000", bold: true }
+  special: { family: "STSong, 宋体, serif", size: 18, color: "#000" }
+punctuation:
+  enable: false
+  style: none
+missingGlyphs:
+  strategy: placeholder
+toggles:
+  removePunctuation: false
+  hideNotes: false
+  enableCircling: true
+  showColumnRules: true
+circling:
+  enabled: true
+  defaultStyle: circle
+  defaultSide: right
+  size: 0.3
+  color: "#a01e1e"
+
+edition:
+  enabled: true
+  binding: xianzhuang
+  cover:
+    color: "#d4c4a8"
+    title: "{{book}}"
+    titleSlip:
+      show: true
+      position: upper-left
+      text: "{{book}}"
+  titleLeaf:
+    layout: centered-vertical
+    title: "{{book}}"
+    subtitle: "{{volume}}"
+    protectiveLeaf: true
+  spine:
+    titleOnFoot: "{{book}}"
+    volumeOnRoot: "{{volume}}"
+    showSewingHoles: true
